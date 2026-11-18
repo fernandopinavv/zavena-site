@@ -95,6 +95,9 @@
 .also h3 { margin: 0; }
 .also p { margin: 0; }
 @media (min-width: 40rem) { .also { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Três itens: uma coluna até o tablet em retrato e três lado a lado a partir dele (duas colunas deixariam um órfão). */
+@media (min-width: 40rem) { .also--3 { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 48rem) { .also--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Planos */
 .plan-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: stretch; }

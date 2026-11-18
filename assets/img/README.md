@@ -55,3 +55,4 @@ Pendências que dependem do aplicativo ou da Google Play (registradas em 04/11/2
 6. **iOS "em breve".** Sem data nem build confirmados; manter o selo sem prazo.
 7. **Faixa do resumo (`captura-resumo-540/1080.webp`).** É um recorte exato (1080x640, a partir de y=1160) de `captura-home-1080.webp`. Ao recapturar a tela inicial, regenerar esse recorte e atualizar o `alt` da faixa em `index.html` com os valores novos.
 8. **Ampliação das capturas.** `assets/js/lightbox.js` transforma cada `.shot__frame--img` em botão com modal `<dialog>`. Validar o modal em aparelho físico antes de publicar (fundo escuro, rolagem e imagem).
+9. **Orçamento (2026-11-18).** A seção "Saiba quanto ainda pode gastar no mês." saiu sem captura (só intro + três itens). Quando houver captura real da tela Orçamento na conta de demonstração (`captura-orcamento-540/1080.webp`, categorias com barra e "Disponível"), trocar a seção pelo formato `feature` com `figure`, como as vizinhas.
